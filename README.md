@@ -58,7 +58,7 @@ Sistema de gestión de torneos deportivos con simulación probabilística.
 
 ## 6. Instalación y ejecución
 ```bash
-git clone https://github.com/usuario/smart-tournament.git
-cd smart-tournament
+git clone https://github.com/josevc12/Parcial-POO.git
+cd Parcial-POO
 pip install -r requirements.txt
 python -m src.main
